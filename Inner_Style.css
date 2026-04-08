@@ -1,0 +1,116 @@
+img {
+    display: block;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #292626;
+
+}
+
+div#parent {
+    border: 1px solid black;
+    width: 780px;
+    margin: 0;
+    background-color: #fff;
+
+}
+
+.both-sides{
+    display: flex;
+    flex-wrap: nowrap;
+
+}
+
+.left-side {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    background-color: lightgrey;
+    justify-content: space-between;
+    padding: 15px;
+
+    nav {
+        a {
+            color: black;
+            display: block;
+            text-decoration: none;
+            border-bottom: 2px solid #60663e;
+            padding: 8px 0 8px 12px;
+            text-transform: uppercase;
+            font-size: 10px;
+
+            &:hover {
+                color: white;
+                background-color: #60663e;
+            }
+        }
+    }
+
+    div.left-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+}
+
+.right-side {
+    width: 62%;
+    background-color: white;
+    padding: 15px;
+    justify-content: space-between;
+
+    h2 {
+        color: red;
+        font-size: 12px;
+    }
+
+    p {
+        font-size: 10px;
+        text-align: justify;
+    }
+}
+
+.section.both-sides{
+    display: flex;
+}
+
+section.footer {
+    background-color: #60663E;
+    text-align: center;
+    color: white;
+    font-size: 11px;
+    padding: 8px 0;
+}
+nav.disclaimers {
+    font-size: 9px;
+    text-transform: lowercase;
+    text-align: right;
+}
+
+nav.secondary{
+    min-height: 20px;
+    padding-right: 20px;
+    font-size: 9px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 3px;
+    margin: 0 5px;
+    color: black;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    a {
+        margin: 0 5px;
+        color: black;
+        text-decoration: none;
+        text-transform: uppercase;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
